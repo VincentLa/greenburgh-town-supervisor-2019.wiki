@@ -15,12 +15,12 @@ fi
 
 Install python
 ```
-$ pyenv install 3.6.5
+$ pyenv install 3.6.2
 ```
 
 Create a new virtual environment and activate
 ```
-pyenv virtualenv 3.6.5 greenburgh
+pyenv virtualenv 3.6.2 greenburgh
 pyenv activate greenburgh
 ```
 
